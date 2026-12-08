@@ -99,6 +99,103 @@ Details(id="id",name="name",mailid="mailid")
 Details("jaswanth",40,"j@gmail")
 Details("sidharth",20,"s@gmail")'''
 
+#splitbill()
+'''while True:
+    def splitbill():
+        a=int(input("enter the total no of friends:"))
+        b=int(input("enter total no of amount:"))
+        print("perhead bill is ",b//a)
+    splitbill()'''
+#by f string
+'''def splitbill():
+        a=int(input("enter the total no of friends:"))
+        b=int(input("enter total no of amount:"))
+        print(f"perhead bill is {b//a}")
+        print("perhead bill is {}".format(b//a))
+splitbill()'''
+
+#format method
+'''def splitbill():
+    a=int(input("enter total no of friends"))
+    b=int(input("enter the total amount"))
+    c=b//a
+    print(f"perhead bill is {c}")
+splitbill()'''
+
+#default arguments
+'''def Grocery(items,price):
+    print("items is %s"%items)
+    print("price is %.2f"%price)
+Grocery("rice",200)'''
+
+'''def Grocery(items="sugar",price=100):
+    print("items is %s"%items)
+    print("price is %.2f"%price)
+Grocery()'''
+
+'''def Grocery(items="sugar",price):#non default argument follows default argument
+    print("items is %s"%items)   # this one is error
+    print("price is %.2f"%price)
+Grocery(500)'''
+
+'''def Grocery(items,price=100):
+    print("items is %s"%items)
+    print("price is %.2f"%price)
+Grocery("ghee")'''
+
+#Bakery--cake,price,qty
+
+# * arguments--> * is used to unpack the elements.
+
+'''a=[2,3,4,5,6,7,8]
+print(a)
+print(*a)
+
+b=(4,5,6,7,8)
+print(b)
+print(*b)
+
+c={7,8,9,10}
+print(c)
+print(*c)
+
+
+d={"name":"pooja","city":"vij"}
+print(d)
+print(*d)
+
+a="codegnan"
+print(a)
+print(*a)
+
+a,b,c=2,3,4
+print(a)
+print(b)
+print(c)
+
+a,b,c=1,2,3,4,5,6,7,8,9
+print(a)
+print(b)
+print(c)#value error'''
+
+*a,b,c=1,2,3,4,5,6,7,8,9
+print(*a)
+print(b)
+print(c)
+
+a,b,*c="codegnan"
+print(a)
+print(b)
+print(*c)
+
+
+
+
+
+
+
+        
+
 
 
 
